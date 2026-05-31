@@ -1,0 +1,57 @@
+{
+  "konu": "II. Meşrutiyet Dönemi",
+  "kaynak_json": "json_cvp\\mesru\\cevap_anahtari.json",
+  "api": "groq",
+  "sorular": [
+    {
+      "no": 1,
+      "soru": "II. Meşrutiyet Dönemi'nin ilan edilmesinde etkili olan faktörleri açıklayınız.",
+      "tam_puan": 50,
+      "kriterler": [
+        {
+          "kriter": "II. Meşrutiyet'in ilan edilmesinde İttihat ve Terakki Cemiyeti'nin rolü",
+          "puan": 15
+        },
+        {
+          "kriter": "Sultan II. Abdülhamid'in baskıcı yönetimine karşı çıkış",
+          "puan": 10
+        },
+        {
+          "kriter": "Anayasal monarşi ve demokratik unsurların siyasi hayata girişi",
+          "puan": 10
+        },
+        {
+          "kriter": "Kanun-i Esasi'nin yeniden yürürlüğe girmesi (23 Temmuz 1908)",
+          "puan": 15
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "soru": "II. Meşrutiyet Dönemi'nde siyasi hayatın şekillenmesinde etkili olan olayları tanımlayınız.",
+      "tam_puan": 50,
+      "kriterler": [
+        {
+          "kriter": "II. Meşrutiyet Dönemi'nde Meclis-i Mebusan'ın yeniden toplanması",
+          "puan": 10
+        },
+        {
+          "kriter": "Basın özgürlüğünün genişlemesi",
+          "puan": 10
+        },
+        {
+          "kriter": "Çok partili siyasetin ilk kez deneyimlenmesi",
+          "puan": 10
+        },
+        {
+          "kriter": "31 Mart Vakası'nın siyasi hayata etkisi",
+          "puan": 10
+        },
+        {
+          "kriter": "Balkan Savaşları'ndaki ağır yenilgiler",
+          "puan": 10
+        }
+      ]
+    }
+  ]
+}

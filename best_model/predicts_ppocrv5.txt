@@ -1,0 +1,349 @@
+./dataset/rec/val/imgs/003153.jpg	ile açak	0.9357469081878662
+./dataset/rec/val/imgs/003154.jpg	bir çrgenlisi ya?eyar	0.8432431817054749
+./dataset/rec/val/imgs/003155.jpg	ksmınen yönderien	0.8070507645606995
+./dataset/rec/val/imgs/003156.jpg	düzeltecek birden	0.9400505423545837
+./dataset/rec/val/imgs/003157.jpg	ille başta herdin	0.9043616056442261
+./dataset/rec/val/imgs/003158.jpg	Ben buna pek ihtimal vermiyorum	0.9593213200569153
+./dataset/rec/val/imgs/003159.jpg	 Yunanlar tacip etti Resmi dlni	0.8754389882087708
+./dataset/rec/val/imgs/003160.jpg	Şimdi ise deplasmanda	0.899780809879303
+./dataset/rec/val/imgs/003161.jpg	gönder	0.9855368733406067
+./dataset/rec/val/imgs/003162.jpg	değerindebi gayın	0.9442867040634155
+./dataset/rec/val/imgs/003163.jpg	öncaklui gonvzazırlaracak	0.8029627799987793
+./dataset/rec/val/imgs/003164.jpg	Sanrse aynı	0.8293605446815491
+./dataset/rec/val/imgs/003165.jpg	güdüsüeden geldiğini	0.9483274221420288
+./dataset/rec/val/imgs/003166.jpg	alındı.	0.9161554574966431
+./dataset/rec/val/imgs/003167.jpg	Bizdeki	0.9964661002159119
+./dataset/rec/val/imgs/003168.jpg	yeri geddiğinde	0.9498788118362427
+./dataset/rec/val/imgs/003169.jpg	Farklı kullaıcı	0.9145797491073608
+./dataset/rec/val/imgs/003170.jpg	neden geçmediğiri de aılklayabili gersun.	0.8997762799263
+./dataset/rec/val/imgs/003171.jpg	hem la' hem ln' kullandığımı	0.8810235261917114
+./dataset/rec/val/imgs/003172.jpg	maçı var İlk	0.943218469619751
+./dataset/rec/val/imgs/003173.jpg	oltında olacake	0.815011203289032
+./dataset/rec/val/imgs/003174.jpg	olabilir mm	0.8969154953956604
+./dataset/rec/val/imgs/003175.jpg	ler silimeçek	0.8714901804924011
+./dataset/rec/val/imgs/003176.jpg	isterildi.	0.9921127557754517
+./dataset/rec/val/imgs/003177.jpg	bu anlamsızlaı kabul	0.9127367734909058
+./dataset/rec/val/imgs/003178.jpg	için öüredi	0.8822128176689148
+./dataset/rec/val/imgs/003179.jpg	üketmenin hazz,	0.9335704445838928
+./dataset/rec/val/imgs/003180.jpg	önünde	0.8715371489524841
+./dataset/rec/val/imgs/003181.jpg	yalnızca	0.9147875308990479
+./dataset/rec/val/imgs/003182.jpg	olarak ekleniyar.	0.9670137763023376
+./dataset/rec/val/imgs/003183.jpg	ayr olucak	0.9843505024909973
+./dataset/rec/val/imgs/003184.jpg	Silinen kllanca	0.8676713705062866
+./dataset/rec/val/imgs/003185.jpg	güvenlik	0.9835704565048218
+./dataset/rec/val/imgs/003186.jpg	son 1b tur rövcnş	0.8490884900093079
+./dataset/rec/val/imgs/003187.jpg	indüğimde tereyağına	0.8943771123886108
+./dataset/rec/val/imgs/003188.jpg	girüş	0.7575392723083496
+./dataset/rec/val/imgs/003189.jpg	yarlıyorşa nu	0.8950163125991821
+./dataset/rec/val/imgs/003190.jpg	yavaş çalışıyordı	0.9160746335983276
+./dataset/rec/val/imgs/003191.jpg	Tesz kartları	0.9058570265769958
+./dataset/rec/val/imgs/003192.jpg	ligi macı geliyor	0.9587274193763733
+./dataset/rec/val/imgs/003193.jpg	seçeden	0.8764821290969849
+./dataset/rec/val/imgs/003194.jpg	Aynen iyle	0.9468717575073242
+./dataset/rec/val/imgs/003195.jpg	kaymaları çok kamk.	0.9373463988304138
+./dataset/rec/val/imgs/003196.jpg	dua eriyoruz.	0.8827968835830688
+./dataset/rec/val/imgs/003197.jpg	değişecek	0.9842445850372314
+./dataset/rec/val/imgs/003198.jpg	aluyarmuş.	0.8933076858520508
+./dataset/rec/val/imgs/003199.jpg	prog ramlanmak is fenen	0.9122751355171204
+./dataset/rec/val/imgs/003200.jpg	senenekisçür	0.6930964589118958
+./dataset/rec/val/imgs/003201.jpg	gerebsiz detaylara	0.9591524600982666
+./dataset/rec/val/imgs/003202.jpg	hangisi ?	0.8628451228141785
+./dataset/rec/val/imgs/003203.jpg	sistermde öyle.	0.9093161821365356
+./dataset/rec/val/imgs/003204.jpg	içtik	0.9326959848403931
+./dataset/rec/val/imgs/003205.jpg	analin dktit mi	0.8743138909339905
+./dataset/rec/val/imgs/003206.jpg	yapay zekanın basit ülerin	0.9098461866378784
+./dataset/rec/val/imgs/003207.jpg	şeklinteki	0.9430965185165405
+./dataset/rec/val/imgs/003208.jpg	manlayı	0.6257506608963013
+./dataset/rec/val/imgs/003209.jpg	çıktısı alındı,	0.9612654447555542
+./dataset/rec/val/imgs/003210.jpg	fiyat	0.9945546984672546
+./dataset/rec/val/imgs/003211.jpg	Dşındaki	0.9681553244590759
+./dataset/rec/val/imgs/003212.jpg	konumu	0.989485502243042
+./dataset/rec/val/imgs/003213.jpg	Yapay zeka le	0.9304008483886719
+./dataset/rec/val/imgs/003214.jpg	evetan	0.8667068481445312
+./dataset/rec/val/imgs/003215.jpg	aynı dilı ise	0.9613608717918396
+./dataset/rec/val/imgs/003216.jpg	e baplanacsı	0.8929763436317444
+./dataset/rec/val/imgs/003217.jpg	isıtolanak.	0.8439960479736328
+./dataset/rec/val/imgs/003218.jpg	eklendi	0.8419704437255859
+./dataset/rec/val/imgs/003219.jpg	kaden budu	0.8284916877746582
+./dataset/rec/val/imgs/003220.jpg	krusun dinyediyrum	0.9150229692459106
+./dataset/rec/val/imgs/003221.jpg	isimleni değişmeyecek	0.8975455164909363
+./dataset/rec/val/imgs/003222.jpg	Ulkenin kuzeyinde meşe ve	0.9446237683296204
+./dataset/rec/val/imgs/003223.jpg	verme	0.898791491985321
+./dataset/rec/val/imgs/003224.jpg	kotoları	0.9300605058670044
+./dataset/rec/val/imgs/003225.jpg	yapılmayacak	0.9486582279205322
+./dataset/rec/val/imgs/003226.jpg	şimddnik dduacak	0.901204526424408
+./dataset/rec/val/imgs/003227.jpg	Dğu	0.8853268623352051
+./dataset/rec/val/imgs/003228.jpg	Tankın hareket	0.9073842763900757
+./dataset/rec/val/imgs/003229.jpg	olacak ilk hız	0.9023628234863281
+./dataset/rec/val/imgs/003230.jpg	en ateşli kayay	0.9478232264518738
+./dataset/rec/val/imgs/003231.jpg	geln	0.8411949276924133
+./dataset/rec/val/imgs/003232.jpg	çekilen liste üözerinde	0.9219430088996887
+./dataset/rec/val/imgs/003233.jpg	Eğer öyleyüe, zdten	0.8916463255882263
+./dataset/rec/val/imgs/003234.jpg	araştık	0.833644449710846
+./dataset/rec/val/imgs/003235.jpg	ççnkü bu	0.8553993701934814
+./dataset/rec/val/imgs/003236.jpg	edebi eserlerinde	0.944773256778717
+./dataset/rec/val/imgs/003237.jpg	Türkae sdelarak 	0.869362473487854
+./dataset/rec/val/imgs/003238.jpg	önsüzü de iki	0.9304043650627136
+./dataset/rec/val/imgs/003239.jpg	görilir.	0.9141309261322021
+./dataset/rec/val/imgs/003240.jpg	yeryüzünü karu,	0.9042895436286926
+./dataset/rec/val/imgs/003241.jpg	Yol güsteren kurden	0.9387892484664917
+./dataset/rec/val/imgs/003242.jpg	Bli Beis " minatül memalik	0.8335772156715393
+./dataset/rec/val/imgs/003243.jpg	sulaının işıkları zama aaman	0.9385193586349487
+./dataset/rec/val/imgs/003244.jpg	destanı etileyon ve	0.9423776865005493
+./dataset/rec/val/imgs/003245.jpg	ise içrisinde	0.9176867008209229
+./dataset/rec/val/imgs/003246.jpg	dönüütürmaktdir.	0.8936158418655396
+./dataset/rec/val/imgs/003247.jpg	Var olan her şeyi	0.8647189140319824
+./dataset/rec/val/imgs/003248.jpg	görm eğilimıinddi.	0.8437662124633789
+./dataset/rec/val/imgs/003249.jpg	gibi kadın,	0.9463186264038086
+./dataset/rec/val/imgs/003250.jpg	peok çok iziyle	0.9214361906051636
+./dataset/rec/val/imgs/003251.jpg	olduğu için	0.9880622625350952
+./dataset/rec/val/imgs/003252.jpg	belirleyan temel öğeleden	0.8973037600517273
+./dataset/rec/val/imgs/003253.jpg	Türk dili kökadli kelimelerde	0.9265044927597046
+./dataset/rec/val/imgs/003254.jpg	ilgili ilk	0.9889365434646606
+./dataset/rec/val/imgs/003255.jpg	etiliğini yüken	0.8713240027427673
+./dataset/rec/val/imgs/003256.jpg	aveam olması	0.9031879305839539
+./dataset/rec/val/imgs/003257.jpg	kabiliyeti nana	0.9358577132225037
+./dataset/rec/val/imgs/003258.jpg	Mitoloği lz.	0.8597235083580017
+./dataset/rec/val/imgs/003259.jpg	saatk alaysınmı	0.8486126661300659
+./dataset/rec/val/imgs/003260.jpg	butkilerin tohumunu tasıyon	0.9138818383216858
+./dataset/rec/val/imgs/003261.jpg	enl iyi stradeyidir	0.880630612373352
+./dataset/rec/val/imgs/003262.jpg	Türkçe öğgrenmesi için	0.8910491466522217
+./dataset/rec/val/imgs/003263.jpg	enmbolu olarak dağmraı mitolaik	0.928139328956604
+./dataset/rec/val/imgs/003264.jpg	" gölgğe"	0.7205514907836914
+./dataset/rec/val/imgs/003265.jpg	İnen mavi	0.9292776584625244
+./dataset/rec/val/imgs/003266.jpg	içünde yarazıldkları	0.9213235974311829
+./dataset/rec/val/imgs/003267.jpg	yaşa. Gagası kartal gagası	0.9256846308708191
+./dataset/rec/val/imgs/003268.jpg	olarak kalmıştır.	0.9375090003013611
+./dataset/rec/val/imgs/003269.jpg	şirlermi Tünk Halk sirine	0.8962996006011963
+./dataset/rec/val/imgs/003270.jpg	Bir köpri isimi	0.8794539570808411
+./dataset/rec/val/imgs/003271.jpg	ve kutseul	0.8821137547492981
+./dataset/rec/val/imgs/003272.jpg	alınma barkı	0.9255687594413757
+./dataset/rec/val/imgs/003273.jpg	konu aır.	0.9327284693717957
+./dataset/rec/val/imgs/003274.jpg	modern Türk nesrinin	0.9027253985404968
+./dataset/rec/val/imgs/003275.jpg	işıla	0.6624738574028015
+./dataset/rec/val/imgs/003276.jpg	devilan bir ede biyat akımı	0.9307913184165955
+./dataset/rec/val/imgs/003277.jpg	kasnif gelotıirmiştir.	0.849264919757843
+./dataset/rec/val/imgs/003278.jpg	slrinden e kitürdnden gelme	0.8905251026153564
+./dataset/rec/val/imgs/003279.jpg	hareketl ihtiya soptamayo kedep	0.8496106266975403
+./dataset/rec/val/imgs/003280.jpg	tanm maasıya ifade etmakkdır	0.8160111308097839
+./dataset/rec/val/imgs/003281.jpg	bir hal aldığı	0.9215378165245056
+./dataset/rec/val/imgs/003282.jpg	Kırkla matfi ile görünmet	0.9510214924812317
+./dataset/rec/val/imgs/003283.jpg	gele kalineden tüaeyua bir sıfat	0.9187990427017212
+./dataset/rec/val/imgs/003284.jpg	glir değildir Bic	0.8455393314361572
+./dataset/rec/val/imgs/003285.jpg	bir gözle bakmış, sirlerinde	0.8941803574562073
+./dataset/rec/val/imgs/003286.jpg	millet kaşısında kudal görerleri	0.9190281629562378
+./dataset/rec/val/imgs/003287.jpg	"örmek 	0.885881245136261
+./dataset/rec/val/imgs/003288.jpg	"yüldırım	0.8811975717544556
+./dataset/rec/val/imgs/003289.jpg	biri , bu fnsenların pçtnde	0.8971633315086365
+./dataset/rec/val/imgs/003290.jpg	sonatının nemdli bir paçasıdır.	0.9350622892379761
+./dataset/rec/val/imgs/003291.jpg	ve gelenekleri	0.947813868522644
+./dataset/rec/val/imgs/003292.jpg	yapratk.	0.848265528678894
+./dataset/rec/val/imgs/003293.jpg	Ancak keduısi	0.9085282683372498
+./dataset/rec/val/imgs/003294.jpg	Beylig ösmenlıyr geriye	0.7472578287124634
+./dataset/rec/val/imgs/003295.jpg	ahslaştırlmış elematlardan	0.9392610788345337
+./dataset/rec/val/imgs/003296.jpg	bir hata ve	0.9349324703216553
+./dataset/rec/val/imgs/003297.jpg	ye dönüsuür.	0.9144155979156494
+./dataset/rec/val/imgs/003298.jpg	Kadenı asyal ve milli bir	0.9349563717842102
+./dataset/rec/val/imgs/003299.jpg	nürk mitolağisi olduğu	0.8922731280326843
+./dataset/rec/val/imgs/003300.jpg	hale apamesidi	0.8316088318824768
+./dataset/rec/val/imgs/003301.jpg	onlara toplumca isknıdik ola	0.8954911828041077
+./dataset/rec/val/imgs/003302.jpg	düsünülkbilir.	0.8636581301689148
+./dataset/rec/val/imgs/003303.jpg	fezhedilen utak	0.9115894436836243
+./dataset/rec/val/imgs/003304.jpg	En önemıli rol kahırarmanın	0.8969509601593018
+./dataset/rec/val/imgs/003305.jpg	Bu pir 0 Belde"	0.9264320135116577
+./dataset/rec/val/imgs/003306.jpg	Bir dil bilgisi erimi olarak dilin tonım ürk dil bilesinin	0.9347822070121765
+./dataset/rec/val/imgs/003307.jpg	öz yönüden iki temelde	0.9625246524810791
+./dataset/rec/val/imgs/003308.jpg	Elki ştirlerindeki dağınıkelık	0.8754212260246277
+./dataset/rec/val/imgs/003309.jpg	büyütüldügünda göörergenidir	0.8889250159263611
+./dataset/rec/val/imgs/003310.jpg	Mahmud verir. K m. şark	0.8736159205436707
+./dataset/rec/val/imgs/003311.jpg	bu fadi sakantular romaziamaden	0.8474862575531006
+./dataset/rec/val/imgs/003312.jpg	degisimi.	0.909256100654602
+./dataset/rec/val/imgs/003313.jpg	ve far. söelkerdeki	0.9084818959236145
+./dataset/rec/val/imgs/003314.jpg	alamları ve hanat	0.9120253920555115
+./dataset/rec/val/imgs/003315.jpg	bir ağaçata olması.	0.8511070609092712
+./dataset/rec/val/imgs/003316.jpg	Çik sirlerinde hayadı	0.9426243305206299
+./dataset/rec/val/imgs/003317.jpg	dili arasındauku	0.8679007887840271
+./dataset/rec/val/imgs/003318.jpg	Yenideı dağa	0.8567836284637451
+./dataset/rec/val/imgs/003319.jpg	knymetlidirler Srirlertd	0.8635473251342773
+./dataset/rec/val/imgs/003320.jpg	hayalere sıgınmat	0.9320704936981201
+./dataset/rec/val/imgs/003321.jpg	bir gece üyasında	0.9881178736686707
+./dataset/rec/val/imgs/003322.jpg	ferdi psikoleşisini ve	0.926787793636322
+./dataset/rec/val/imgs/003323.jpg	Rüya Oğuçe	0.8552882075309753
+./dataset/rec/val/imgs/003324.jpg	ifade etmek için	0.9210929274559021
+./dataset/rec/val/imgs/003325.jpg	lisonı olmak	0.9544950127601624
+./dataset/rec/val/imgs/003326.jpg	Dünya saı. sarmas rni Denirag tar tunlmışır	0.7766041159629822
+./dataset/rec/val/imgs/003327.jpg	giri özefi olardk değilde	0.9522220492362976
+./dataset/rec/val/imgs/003328.jpg	istesi göşeriyoer	0.8249654173851013
+./dataset/rec/val/imgs/003329.jpg	güzel bir	0.9040759205818176
+./dataset/rec/val/imgs/003330.jpg	için	0.9909148216247559
+./dataset/rec/val/imgs/003331.jpg	yapmay unutma?	0.8390522003173828
+./dataset/rec/val/imgs/003332.jpg	kllan. Başımz	0.8561806082725525
+./dataset/rec/val/imgs/003333.jpg	harici malzemeler seçildi	0.9660117626190186
+./dataset/rec/val/imgs/003334.jpg	bilim	0.9503284692764282
+./dataset/rec/val/imgs/003335.jpg	tek ter tüm	0.8274145126342773
+./dataset/rec/val/imgs/003336.jpg	elm miyü	0.8715978860855103
+./dataset/rec/val/imgs/003337.jpg	üzerme detayl	0.9847654104232788
+./dataset/rec/val/imgs/003338.jpg	bğkysy	0.765813410282135
+./dataset/rec/val/imgs/003339.jpg	iİk	0.6280393600463867
+./dataset/rec/val/imgs/003340.jpg	Takip	0.9111960530281067
+./dataset/rec/val/imgs/003341.jpg	döruluğunu	0.9247118234634399
+./dataset/rec/val/imgs/003342.jpg	mü verilmeli yaksa	0.9500082731246948
+./dataset/rec/val/imgs/003343.jpg	Cehenemi biz yarattık	0.9143508076667786
+./dataset/rec/val/imgs/003344.jpg	Şalka yauptım takiki asla baEka	0.878933310508728
+./dataset/rec/val/imgs/003345.jpg	göşmeye	0.9556707143783569
+./dataset/rec/val/imgs/003346.jpg	her edildiğinde	0.9744914770126343
+./dataset/rec/val/imgs/003347.jpg	Fenerbrihee'nin pers embe ini	0.8405696749687195
+./dataset/rec/val/imgs/003348.jpg	kadar kötü sürığyadlar	0.9213130474090576
+./dataset/rec/val/imgs/003349.jpg	butanuna asllduşında	0.9242460131645203
+./dataset/rec/val/imgs/003350.jpg	isteniüe	0.9623345136642456
+./dataset/rec/val/imgs/003351.jpg	verediğiei önenmi farzla	0.8317206501960754
+./dataset/rec/val/imgs/003352.jpg	isteniyor.	0.9706218838691711
+./dataset/rec/val/imgs/003353.jpg	alınmışt Dğzeltecek	0.912020742893219
+./dataset/rec/val/imgs/003354.jpg	ve teesieiler	0.8507744073867798
+./dataset/rec/val/imgs/003355.jpg	ederken arzaları gidermek	0.9678918719291687
+./dataset/rec/val/imgs/003356.jpg	dğiştirme	0.9224624633789062
+./dataset/rec/val/imgs/003357.jpg	değerler	0.9909432530403137
+./dataset/rec/val/imgs/003358.jpg	sönümlu ötaciae mıyı	0.8591927289962769
+./dataset/rec/val/imgs/003359.jpg	dütkltmai yapıldı	0.9305421710014343
+./dataset/rec/val/imgs/003360.jpg	göndremiyor	0.925167441368103
+./dataset/rec/val/imgs/003361.jpg	halinde 2 farcç	0.827829122543335
+./dataset/rec/val/imgs/003362.jpg	olan projeler	0.9180710911750793
+./dataset/rec/val/imgs/003363.jpg	güncelenemeli	0.8578784465789795
+./dataset/rec/val/imgs/003364.jpg	düşenlendi	0.9379311800003052
+./dataset/rec/val/imgs/003365.jpg	gerk yak.	0.9762359261512756
+./dataset/rec/val/imgs/003366.jpg	ile ilgili	0.9281032681465149
+./dataset/rec/val/imgs/003367.jpg	Kısa Bir Metin	0.9209213256835938
+./dataset/rec/val/imgs/003368.jpg	yane sörlenen	0.7851152420043945
+./dataset/rec/val/imgs/003369.jpg	anlatılanların şebebinin de insanın	0.9532173275947571
+./dataset/rec/val/imgs/003370.jpg	kart bitti	0.8979141116142273
+./dataset/rec/val/imgs/003371.jpg	silinemez.	0.7890462875366211
+./dataset/rec/val/imgs/003372.jpg	haliyle	0.8252888917922974
+./dataset/rec/val/imgs/003373.jpg	kontrol etti	0.9519134163856506
+./dataset/rec/val/imgs/003374.jpg	olmamaka birlıute	0.9090290069580078
+./dataset/rec/val/imgs/003375.jpg	kurlacak	0.9413553476333618
+./dataset/rec/val/imgs/003376.jpg	olduğa içnin	0.9129347205162048
+./dataset/rec/val/imgs/003377.jpg	oır	0.7398066520690918
+./dataset/rec/val/imgs/003378.jpg	Sorvmluyaz ve	0.8625156879425049
+./dataset/rec/val/imgs/003379.jpg	Hz tayairi için	0.8408013582229614
+./dataset/rec/val/imgs/003380.jpg	Cünyanın en iyi teknik adamlarından bir 	0.9261089563369751
+./dataset/rec/val/imgs/003381.jpg	tazk	0.9261178970336914
+./dataset/rec/val/imgs/003382.jpg	yererli sayırcda örnek verineiz	0.8811222314834595
+./dataset/rec/val/imgs/003383.jpg	kapital ekonemik düzendedi	0.9321812391281128
+./dataset/rec/val/imgs/003384.jpg	btkileinin ve	0.917241096496582
+./dataset/rec/val/imgs/003385.jpg	ekibmia elrsii	0.8800416588783264
+./dataset/rec/val/imgs/003386.jpg	Fabrika	0.9550166726112366
+./dataset/rec/val/imgs/003387.jpg	ile lgili hatalar.	0.8607568740844727
+./dataset/rec/val/imgs/003388.jpg	elimzle ömdük	0.8616135120391846
+./dataset/rec/val/imgs/003389.jpg	takılmamak anahtar	0.927484393119812
+./dataset/rec/val/imgs/003390.jpg	çakuşıyer soar	0.776473879814148
+./dataset/rec/val/imgs/003391.jpg	kendi kuyrığunu ien bir	0.9490648508071899
+./dataset/rec/val/imgs/003392.jpg	se iptal et.	0.9090778231620789
+./dataset/rec/val/imgs/003393.jpg	kutsasın ve ku metinlariı	0.8795323371887207
+./dataset/rec/val/imgs/003394.jpg	bağlantıları kontral	0.9567536115646362
+./dataset/rec/val/imgs/003395.jpg	oluştur	0.8984403610229492
+./dataset/rec/val/imgs/003396.jpg	tok çıkiin	0.8916390538215637
+./dataset/rec/val/imgs/003397.jpg	kabi et.	0.8453482985496521
+./dataset/rec/val/imgs/003398.jpg	boş gözüküyor	0.9068280458450317
+./dataset/rec/val/imgs/003399.jpg	hiç sevmiyorum ve	0.9680535793304443
+./dataset/rec/val/imgs/003400.jpg	yağ atarmış	0.944659411907196
+./dataset/rec/val/imgs/003401.jpg	udlar bi sinıptan çeklebilkir.	0.8316653966903687
+./dataset/rec/val/imgs/003402.jpg	yepp yeri	0.8390227556228638
+./dataset/rec/val/imgs/003403.jpg	'ya değil	0.9135406017303467
+./dataset/rec/val/imgs/003404.jpg	denir	0.9146360158920288
+./dataset/rec/val/imgs/003405.jpg	kartina getirildi	0.9788733124732971
+./dataset/rec/val/imgs/003406.jpg	evinde 3 yemişsinm,	0.9204641580581665
+./dataset/rec/val/imgs/003407.jpg	içerisimde	0.8519009351730347
+./dataset/rec/val/imgs/003408.jpg	ölçüler	0.9880394339561462
+./dataset/rec/val/imgs/003409.jpg	içlem	0.84876549243927
+./dataset/rec/val/imgs/003410.jpg	mağruruz. Biz bu derumu büyük	0.9311316013336182
+./dataset/rec/val/imgs/003411.jpg	mesagı da ver	0.8137819766998291
+./dataset/rec/val/imgs/003412.jpg	üstünde	0.9180747866630554
+./dataset/rec/val/imgs/003413.jpg	edildi	0.8864650130271912
+./dataset/rec/val/imgs/003414.jpg	Rigte ise 2. sıraday2	0.8370862007141113
+./dataset/rec/val/imgs/003415.jpg	güncel	0.9177958369255066
+./dataset/rec/val/imgs/003416.jpg	fkar. kalenm de	0.8749855160713196
+./dataset/rec/val/imgs/003417.jpg	yani yemeden	0.9925150871276855
+./dataset/rec/val/imgs/003418.jpg	yüzümüz ne zmüı güleck?	0.8916659355163574
+./dataset/rec/val/imgs/003419.jpg	almasını berlyorsun	0.9391714334487915
+./dataset/rec/val/imgs/003420.jpg	öşlemleri için	0.8998953104019165
+./dataset/rec/val/imgs/003421.jpg	Genciz cahiliz	0.9591694474220276
+./dataset/rec/val/imgs/003422.jpg	Çok mcıntıksız!	0.8750681281089783
+./dataset/rec/val/imgs/003423.jpg	arzalarını teslımn	0.9338915944099426
+./dataset/rec/val/imgs/003424.jpg	zersiyan	0.8530697822570801
+./dataset/rec/val/imgs/003425.jpg	almalıyıi hace. ya	0.827399730682373
+./dataset/rec/val/imgs/003426.jpg	için önçeki	0.950164794921875
+./dataset/rec/val/imgs/003427.jpg	filteleme butonü	0.8554679155349731
+./dataset/rec/val/imgs/003428.jpg	 tafa	0.8338262438774109
+./dataset/rec/val/imgs/003429.jpg	armen değerler	0.882937490940094
+./dataset/rec/val/imgs/003430.jpg	ölçüde konzrol	0.9563560485839844
+./dataset/rec/val/imgs/003431.jpg	ama yalan yau, işimiz	0.8501772284507751
+./dataset/rec/val/imgs/003432.jpg	Bule dönerker	0.9078601598739624
+./dataset/rec/val/imgs/003433.jpg	İspaya"'da para	0.8744040131568909
+./dataset/rec/val/imgs/003434.jpg	sahüz ama bazı	0.8792420029640198
+./dataset/rec/val/imgs/003435.jpg	yardımcısı olarak veya	0.9849035143852234
+./dataset/rec/val/imgs/003436.jpg	En	0.95745849609375
+./dataset/rec/val/imgs/003437.jpg	Önelilkk	0.8979226350784302
+./dataset/rec/val/imgs/003438.jpg	Bu olay benim 3 sene içinde	0.9418850541114807
+./dataset/rec/val/imgs/003439.jpg	kartından	0.949467658996582
+./dataset/rec/val/imgs/003440.jpg	geçim kayreğı	0.919001042842865
+./dataset/rec/val/imgs/003441.jpg	barındıran sehrin baskenti	0.8685315847396851
+./dataset/rec/val/imgs/003442.jpg	değilce	0.8595771193504333
+./dataset/rec/val/imgs/003443.jpg	Artk	0.8104689717292786
+./dataset/rec/val/imgs/003444.jpg	eyer yoksa	0.9249197244644165
+./dataset/rec/val/imgs/003445.jpg	Hata mesraylar nasl	0.8777575492858887
+./dataset/rec/val/imgs/003446.jpg	iokte var	0.8710755705833435
+./dataset/rec/val/imgs/003447.jpg	bayülaç arcuk	0.8617110848426819
+./dataset/rec/val/imgs/003448.jpg	kartına glder	0.9263681173324585
+./dataset/rec/val/imgs/003449.jpg	söküldü sadece	0.9500657320022583
+./dataset/rec/val/imgs/003450.jpg	oduğu	0.8259456753730774
+./dataset/rec/val/imgs/003451.jpg	ses göndeirkon	0.9575263857841492
+./dataset/rec/val/imgs/003452.jpg	Bir prgrameç olarak öniversitededi	0.9364311099052429
+./dataset/rec/val/imgs/003453.jpg	emin olamam.	0.9697285294532776
+./dataset/rec/val/imgs/003454.jpg	Doğe	0.7427308559417725
+./dataset/rec/val/imgs/003455.jpg	teiler	0.9138465523719788
+./dataset/rec/val/imgs/003456.jpg	Her	0.8633392453193665
+./dataset/rec/val/imgs/003457.jpg	büyk ihtim )	0.7945699691772461
+./dataset/rec/val/imgs/003458.jpg	Kolum ağrıyor..	0.8596153855323792
+./dataset/rec/val/imgs/003459.jpg	çekidi.	0.877656102180481
+./dataset/rec/val/imgs/003460.jpg	hatası 1kapı	0.8945753574371338
+./dataset/rec/val/imgs/003461.jpg	herharyi bir	0.9159383177757263
+./dataset/rec/val/imgs/003462.jpg	dosyasındaki	0.9106304049491882
+./dataset/rec/val/imgs/003463.jpg	kaybetti.	0.9052395224571228
+./dataset/rec/val/imgs/003464.jpg	verecağimi içi	0.9326691627502441
+./dataset/rec/val/imgs/003465.jpg	çalışıyor mv kantıraol	0.8989980220794678
+./dataset/rec/val/imgs/003466.jpg	anlayabilecek	0.9818435907363892
+./dataset/rec/val/imgs/003467.jpg	ader bize güler	0.9426587820053101
+./dataset/rec/val/imgs/003468.jpg	otaşyazıldı.	0.8402013182640076
+./dataset/rec/val/imgs/003469.jpg	plakaya göğr	0.897698700428009
+./dataset/rec/val/imgs/003470.jpg	Kart Karşılıkları	0.906776487827301
+./dataset/rec/val/imgs/003471.jpg	mühendir	0.862842321395874
+./dataset/rec/val/imgs/003472.jpg	hak gikr.	0.7987620830535889
+./dataset/rec/val/imgs/003473.jpg	eağu dlalmuş	0.8819994330406189
+./dataset/rec/val/imgs/003474.jpg	oluşturma sistemi	0.894622802734375
+./dataset/rec/val/imgs/003475.jpg	dünyga gürüşünü	0.885335385799408
+./dataset/rec/val/imgs/003476.jpg	ve orada padüşahın kzkyla	0.9153624176979065
+./dataset/rec/val/imgs/003477.jpg	Bir başka örün ise	0.8951940536499023
+./dataset/rec/val/imgs/003478.jpg	Yakın daguda kortalla	0.9773669242858887
+./dataset/rec/val/imgs/003479.jpg	deuaei temsil eden semlok.	0.8903452754020691
+./dataset/rec/val/imgs/003480.jpg	ne bir belağatli insan	0.9013347625732422
+./dataset/rec/val/imgs/003481.jpg	başka bir esari orasaydı,	0.907122790813446
+./dataset/rec/val/imgs/003482.jpg	Eski sürimizi	0.9371106624603271
+./dataset/rec/val/imgs/003483.jpg	nolktaları yenvi ve	0.8429980874061584
+./dataset/rec/val/imgs/003484.jpg	Türldein önce çanrı sanna	0.9255122542381287
+./dataset/rec/val/imgs/003485.jpg	faklılıklerını artaya	0.9587903618812561
+./dataset/rec/val/imgs/003486.jpg	diğer insaları gibi avcaılık	0.9398781061172485
+./dataset/rec/val/imgs/003487.jpg	veilmistir. T. destadaında	0.9110482931137085
+./dataset/rec/val/imgs/003488.jpg	Pıpk mai gibi resim	0.9529844522476196
+./dataset/rec/val/imgs/003489.jpg	ilk ana verilmiztir padişahlar padiışahıt	0.9236713647842407
+./dataset/rec/val/imgs/003490.jpg	bunladan bazlarıdır.	0.8900719881057739
+./dataset/rec/val/imgs/003491.jpg	eçeşitli süülomele ve	0.8331536650657654
+./dataset/rec/val/imgs/003492.jpg	üçüncü oahtardır.	0.8641016483306885
+./dataset/rec/val/imgs/003493.jpg	ayrımavsıya da	0.8592341542243958
+./dataset/rec/val/imgs/003494.jpg	.. olgunluk dönami	0.9193472266197205
+./dataset/rec/val/imgs/003495.jpg	Caöüney iran islam cumn	0.7767739295959473
+./dataset/rec/val/imgs/003496.jpg	kabul edilmiştir. zırh	0.9564486145973206
+./dataset/rec/val/imgs/003497.jpg	karnını keserek	0.9777360558509827
+./dataset/rec/val/imgs/003498.jpg	yıldızlara tonların bulunduğau	0.8901087045669556
+./dataset/rec/val/imgs/003499.jpg	'Gök anrıya ben	0.880497932434082
+./dataset/rec/val/imgs/003500.jpg	kaafında	0.9952942132949829
+./dataset/rec/val/imgs/003501.jpg	ötümlü olarak söylnir.	0.932394802570343

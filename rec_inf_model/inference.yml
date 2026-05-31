@@ -1,0 +1,144 @@
+Global:
+  model_name: latin_PP-OCRv5_mobile_rec
+Hpi:
+  backend_configs:
+    paddle_infer:
+      trt_dynamic_shapes: &id001
+        x:
+        - - 1
+          - 3
+          - 48
+          - 160
+        - - 1
+          - 3
+          - 48
+          - 320
+        - - 8
+          - 3
+          - 48
+          - 3200
+    tensorrt:
+      dynamic_shapes: *id001
+PreProcess:
+  transform_ops:
+  - DecodeImage:
+      channel_first: false
+      img_mode: RGB
+  - CTCLabelEncode:
+      character_dict_path: ./ppocr/utils/dict/turkish_dict.txt
+      max_text_length: 80
+      use_space_char: true
+  - RecResizeImg:
+      image_shape:
+      - 3
+      - 48
+      - 256
+  - KeepKeys:
+      keep_keys:
+      - image
+      - label
+      - length
+PostProcess:
+  name: CTCLabelDecode
+  character_dict:
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - a
+  - b
+  - c
+  - ç
+  - d
+  - e
+  - f
+  - g
+  - ğ
+  - h
+  - ı
+  - i
+  - j
+  - k
+  - l
+  - m
+  - n
+  - o
+  - ö
+  - p
+  - r
+  - s
+  - ş
+  - t
+  - u
+  - ü
+  - v
+  - y
+  - z
+  - A
+  - B
+  - C
+  - Ç
+  - D
+  - E
+  - F
+  - G
+  - Ğ
+  - H
+  - I
+  - İ
+  - J
+  - K
+  - L
+  - M
+  - N
+  - O
+  - Ö
+  - P
+  - R
+  - S
+  - Ş
+  - T
+  - U
+  - Ü
+  - V
+  - Y
+  - Z
+  - .
+  - ','
+  - '?'
+  - '!'
+  - ':'
+  - ;
+  - '-'
+  - _
+  - (
+  - )
+  - '['
+  - ']'
+  - '{'
+  - '}'
+  - '"'
+  - ''''
+  - '@'
+  - '#'
+  - '%'
+  - '&'
+  - +
+  - '='
+  - '*'
+  - /
+  - \
+  - '|'
+  - <
+  - '>'
+  - «
+  - »
+  - “
+  - ”
+  - …
